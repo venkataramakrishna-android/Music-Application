@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--<androidx.cardview.widget.CardView-->
+<!--    xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_margin="8dp"-->
+<!--    app:cardCornerRadius="12dp"-->
+<!--    app:cardElevation="6dp">-->
+
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:orientation="horizontal"-->
+<!--        android:padding="10dp"-->
+<!--        android:gravity="center_vertical">-->
+
+<!--        &lt;!&ndash; Album Image &ndash;&gt;-->
+<!--        <ImageView-->
+<!--            android:id="@+id/musicImage"-->
+<!--            android:layout_width="70dp"-->
+<!--            android:layout_height="70dp"-->
+<!--            android:scaleType="centerCrop"-->
+<!--            android:background="@android:color/darker_gray"-->
+<!--            android:layout_marginEnd="12dp" />-->
+
+<!--        &lt;!&ndash; Title + Artist &ndash;&gt;-->
+<!--        <LinearLayout-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_weight="1"-->
+<!--            android:orientation="vertical">-->
+
+<!--            <TextView-->
+<!--                android:id="@+id/musicTitle"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Song Title"-->
+<!--                android:textSize="16sp"-->
+<!--                android:textStyle="bold"-->
+<!--                android:textColor="#000" />-->
+
+<!--            <TextView-->
+<!--                android:id="@+id/musicArtist"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Artist Name"-->
+<!--                android:textSize="13sp"-->
+<!--                android:textColor="#777" />-->
+<!--        </LinearLayout>-->
+
+<!--        &lt;!&ndash; Play Button &ndash;&gt;-->
+<!--        <ImageButton-->
+<!--            android:id="@+id/btnPlay"-->
+<!--            android:layout_width="45dp"-->
+<!--            android:layout_height="45dp"-->
+<!--            android:background="?attr/selectableItemBackgroundBorderless"-->
+<!--            android:tint="@android:color/holo_green_dark"-->
+<!--            app:srcCompat="@android:drawable/ic_media_play" />-->
+
+<!--        &lt;!&ndash; Pause Button &ndash;&gt;-->
+<!--        <ImageButton-->
+<!--            android:id="@+id/btnPause"-->
+<!--            android:layout_width="45dp"-->
+<!--            android:layout_height="45dp"-->
+<!--            android:background="?attr/selectableItemBackgroundBorderless"-->
+<!--            android:tint="@android:color/holo_red_dark"-->
+<!--            app:srcCompat="@android:drawable/ic_media_pause" />-->
+
+<!--    </LinearLayout>-->
+
+<!--</androidx.cardview.widget.CardView>-->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <!-- Album Image -->
+        <ImageView
+            android:id="@+id/musicImage"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:scaleType="centerCrop"
+            android:background="#444444"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Title -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/musicTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Song Title"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/musicSub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Artist"
+                android:textColor="#777777"
+                android:textSize="12sp"/>
+        </LinearLayout>
+
+        <!-- Play -->
+        <ImageButton
+            android:id="@+id/btnPlay"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:background="@android:color/transparent"
+            android:src="@android:drawable/ic_media_play"
+            android:tint="#1DB954"/>
+
+        <!-- Pause -->
+        <ImageButton
+            android:id="@+id/btnPause"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:background="@android:color/transparent"
+            android:src="@android:drawable/ic_media_pause"
+            android:tint="#FF4444"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
